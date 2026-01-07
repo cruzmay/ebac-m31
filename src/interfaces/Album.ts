@@ -1,0 +1,65 @@
+export interface ArtistAlbum {
+    album: ArtistAlbumItem[];
+}
+
+export interface ArtistAlbumItem {
+    idAlbum: string | null;
+    idArtist: string | null;   
+    idLabel: string | null;
+    strAlbum: string | null;   
+    strAlbumStripped: string | null;
+    strArtist: string | null;
+    strArtistStripped: string | null;
+    intYearReleased: string | null;    
+    strStyle: string | null;
+    strGenre: string | null;
+    strLabel: string | null;
+    strReleaseFormat: string | null;
+    intSales: string | null;
+    strAlbumThumb: string | null;
+    strAlbumThumbHQ: string | null;
+    strAlbumBack: string | null;
+    strAlbumCDart: string | null;
+    strAlbumSpine: string | null;
+    strAlbum3DCase: string | null;
+    strAlbum3DFlat: string | null;
+    strAlbum3DFace: string | null;
+    strAlbum3DThumb: string | null;
+    strDescriptionEN: string | null;
+    strDescriptionDE: string | null;
+    strDescriptionFR: string | null;
+    strDescriptionCN: string | null;
+    strDescriptionIT: string | null;
+    strDescriptionJP: string | null;
+    strDescriptionRU: string | null;
+    strDescriptionES: string | null; 
+    strDescriptionPT: string | null;
+    strDescriptionSE: string | null;
+    strDescriptionNL: string | null;
+    strDescriptionHU: string | null; 
+    strDescriptionNO: string | null;
+    strDescriptionIL: string | null;
+    strDescriptionPL: string | null;
+    intLoved: string | null; 
+    intScore: string | null;
+    intScoreVotes: string | null;
+    strReview: string | null;
+    strMood: string | null;
+    strTheme: string | null;
+    strSpeed: string | null;
+    strLocation: string | null;
+    strMusicBrainzID: string | null;
+    strMusicBrainzArtistID: string | null;
+    strAllMusicID: string | null;    
+    strBBCReviewID: string | null;
+    strRateYourMusicID: string | null;
+    strDiscogsID: string | null;
+    strWikidataID: string | null;
+    strWikipediaID: string | null;
+    strGeniusID: string | null;
+    strLyricWikiID: string | null;
+    strMusicMozID: string | null;
+    strItunesID: string | null;
+    strAmazonID: string | null;
+    strLocked: string | null;
+}
